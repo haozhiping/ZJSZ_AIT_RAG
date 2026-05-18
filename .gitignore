@@ -1,0 +1,31 @@
+# Build and temporary files
+data/
+**/node_modules/
+.env
+*.log
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.vscode/
+.idea/
+
+
+# Local documents and external paths (as requested)
+changelogs/
+backend/output/**
+D:/code/zjsz/changelogs
+D:/code/zjsz/skills
+ragflow/**
+
+# Python environment
+env/
+venv/
+.venv/
+.Python
+pip-log.txt
+.cache/
+
+# OS files
+.DS_Store
+Thumbs.db

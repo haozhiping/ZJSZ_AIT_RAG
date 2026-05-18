@@ -1,0 +1,131 @@
+.repository-page {
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  padding: 18px 40px;
+  box-sizing: border-box;
+  width: 100%;
+
+  .repository-page__header {
+    padding-top: 20px;
+    padding-bottom: 25px;
+
+    .title {
+      font-size: 24px;
+      font-weight: bold;
+      color: #333;
+    }
+
+    .desc {
+      font-size: 16px;
+      color: #717171;
+    }
+  }
+
+  .repository-page__content {
+    display: flex;
+    gap: 24px;
+    flex: 1;
+    min-height: 0; // 关键：允许内容收缩
+  }
+
+  .folder-sidebar {
+    width: 260px;
+    background: #fff;
+    border-radius: 12px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+
+    &__header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid #f0f0f0;
+      color: #333;
+      font-weight: 600;
+    }
+
+    &__list {
+      flex: 1;
+      overflow-y: auto;
+
+      .folder-item {
+        padding: 10px 12px;
+        border-radius: 8px;
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 4px;
+        transition: all 0.2s;
+        color: #555;
+
+        &:hover {
+          background: #f5f7fa;
+          color: #1890ff;
+
+          .delete-btn {
+            opacity: 1;
+          }
+        }
+
+        &.active {
+          background: #e6f7ff;
+          color: #1890ff;
+          font-weight: 500;
+        }
+
+        .name {
+          flex: 1;
+          overflow: hidden;
+          text-overflow: ellipsis;
+          white-space: nowrap;
+        }
+
+        .delete-btn {
+          opacity: 0;
+          transition: opacity 0.2s;
+        }
+      }
+    }
+  }
+
+  .repository-page__body {
+    flex: 1;
+    background-color: white;
+    padding: 16px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+
+    .header {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+  }
+
+  .repository-page__file-name {
+    color: #409eff;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    display: flex;
+    align-items: center;
+
+    .icon {
+      width: 20px;
+      height: 20px;
+      margin-right: 8px;
+      flex-shrink: 0;
+    }
+  }
+}
